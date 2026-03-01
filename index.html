@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>COMP804 Assessment Task 3</title>
+
+<style>
+
+/* ===============================
+   GENERAL PAGE STYLE
+================================= */
+body {
+    font-family: Arial, sans-serif;
+    margin: 30px;
+    background-color: #f4f6f9;
+    line-height: 1.6;
+}
+
+/* ===============================
+   TASK 1 – HEADER STYLING
+================================= */
+.header-style {
+    color: white;
+    background-color: #2c3e50;
+    border: 3px solid #1abc9c;
+    padding: 15px;
+    text-align: center;
+    margin-bottom: 10px;
+    border-radius: 8px;
+}
+
+/* ===============================
+   SECTION HEADINGS
+================================= */
+.section-heading {
+    margin-top: 50px;
+    color: #2c3e50;
+    border-bottom: 3px solid #2c3e50;
+    padding-bottom: 5px;
+}
+
+/* ===============================
+   TASK 2 – KEY DATES TABLE
+================================= */
+.keydates {
+    width: 100%;
+    border-collapse: collapse;
+    font-family: Verdana;
+}
+
+.keydates th {
+    background-color: #34495e;
+    color: white;
+    padding: 10px;
+}
+
+.keydates td {
+    padding: 10px;
+    border: 2px dashed #2c3e50;
+}
+
+.keydates tr:nth-child(even) {
+    background-color: #ecf0f1;
+}
+
+.keydates tr:nth-child(odd) {
+    background-color: #d5f5e3;
+}
+
+/* ===============================
+   TASK 3 – WEB ATTACK TABLE
+================================= */
+.attack-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.attack-table th {
+    background-color: #8e44ad;
+    color: white;
+    padding: 10px;
+}
+
+.attack-table td {
+    border: 2px solid #8e44ad;
+    padding: 15px;
+    vertical-align: top;
+}
+
+.attack-table img {
+    width: 150px;
+    margin-top: 5px;
+}
+
+/* ===============================
+   TASK 4 – BUTTONS
+================================= */
+button {
+    padding: 10px 20px;
+    margin-right: 10px;
+    cursor: pointer;
+    border-radius: 5px;
+    border: none;
+    background-color: #3498db;
+    color: white;
+}
+
+button:hover {
+    background-color: #2980b9;
+}
+
+.active {
+    background-color: orange !important;
+}
+
+#imageArea img {
+    width: 200px;
+    margin-top: 10px;
+}
+
+input {
+    padding: 8px;
+    width: 250px;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- ================= TASK 1 ================= -->
+
+<h1 class="header-style">Muhammad Usman Fayyaz - MUF958</h1>
+<h2 class="header-style">COMP804 – Web Security</h2>
+<h3 class="header-style">Assessment Task 3 – Due 2 March 2026</h3>
+
+<!-- ================= TASK 2 ================= -->
+
+<h2 class="section-heading">Task 2 – Key Dates Table</h2>
+
+<table class="keydates">
+<tr>
+<th>Date</th>
+<th>Event</th>
+<th>Link</th>
+</tr>
+
+<tr>
+<td>2 March 2026</td>
+<td>Assignment Submission Deadline</td>
+<td><a href="https://www.uow.edu.au/student/dates/" target="_blank">UOW Key Dates</a></td>
+</tr>
+
+<tr>
+<td>15 April 2026</td>
+<td>Mid Session Break</td>
+<td><a href="https://www.uow.edu.au/student/dates/" target="_blank">UOW Key Dates</a></td>
+</tr>
+
+<tr>
+<td>30 May 2026</td>
+<td>Final Exam Period</td>
+<td><a href="https://www.uow.edu.au/student/dates/" target="_blank">UOW Key Dates</a></td>
+</tr>
+
+</table>
+
+<!-- ================= TASK 3 ================= -->
+
+<h2 class="section-heading">Task 3 – 10 Types of Web Attacks</h2>
+
+<table class="attack-table">
+<tr>
+<th>Name</th>
+<th>Web Attacks</th>
+</tr>
+
+<tr>
+<td>SQL Injection<br><img src="sql.jpg"></td>
+<td>
+SQL Injection exploits vulnerabilities in database-driven applications. Attackers insert malicious SQL statements into input fields. This can result in unauthorized access or data loss.
+<br>
+<a href="https://owasp.org/www-community/attacks/SQL_Injection" target="_blank">Reference – OWASP</a>
+</td>
+</tr>
+
+<tr>
+<td>Cross-Site Scripting (XSS)<br><img src="xss.jpg"></td>
+<td>
+XSS allows attackers to inject malicious scripts into web pages. These scripts execute in users' browsers. It can steal cookies and session tokens.
+<br>
+<a href="https://owasp.org/www-community/attacks/xss/" target="_blank">Reference – OWASP</a>
+</td>
+</tr>
+
+<tr>
+<td>Cross-Site Request Forgery (CSRF)<br><img src="csrf.jpg"></td>
+<td>
+CSRF tricks authenticated users into submitting unintended requests. The attacker exploits trust between browser and website. Sensitive actions may be performed without user consent.
+<br>
+<a href="https://owasp.org/www-community/attacks/csrf" target="_blank">Reference – OWASP</a>
+</td>
+</tr>
+
+<tr>
+<td>Phishing<br><img src="phishing.jpg"></td>
+<td>
+Phishing deceives users into revealing personal information. Attackers impersonate legitimate organizations. It commonly occurs through fake emails and websites.
+<br>
+<a href="https://www.cyber.gov.au" target="_blank">Reference – Australian Cyber Security Centre</a>
+</td>
+</tr>
+
+<tr>
+<td>Man-in-the-Middle (MITM)<br><img src="mitm.jpg"></td>
+<td>
+MITM attacks intercept communication between two parties. Attackers can eavesdrop or modify transmitted data. Public WiFi networks are common targets.
+<br>
+<a href="https://owasp.org/www-community/attacks/Man-in-the-middle_attack" target="_blank">Reference – OWASP</a>
+</td>
+</tr>
+
+<tr>
+<td>Distributed Denial of Service (DDoS)<br><img src="ddos.jpg"></td>
+<td>
+DDoS floods servers with massive traffic. This overwhelms systems and makes services unavailable. It can cause financial and reputational damage.
+<br>
+<a href="https://www.cloudflare.com/learning/ddos/what-is-a-ddos-attack/" target="_blank">Reference – Cloudflare</a>
+</td>
+</tr>
+
+<tr>
+<td>Brute Force Attack<br><img src="bruteforce.jpg"></td>
+<td>
+Brute force attacks attempt many password combinations. Weak passwords increase vulnerability. Account lockout mechanisms help prevent this.
+<br>
+<a href="https://owasp.org/www-community/attacks/Brute_force_attack" target="_blank">Reference – OWASP</a>
+</td>
+</tr>
+
+<tr>
+<td>Session Hijacking<br><img src="session.jpg"></td>
+<td>
+Session hijacking steals a valid session ID. Attackers impersonate legitimate users. It often results from unsecured connections.
+<br>
+<a href="https://owasp.org/www-community/attacks/Session_hijacking_attack" target="_blank">Reference – OWASP</a>
+</td>
+</tr>
+
+<tr>
+<td>Clickjacking<br><img src="clickjacking.jpg"></td>
+<td>
+Clickjacking tricks users into clicking hidden elements. Invisible frames overlay legitimate content. Users perform unintended actions.
+<br>
+<a href="https://owasp.org/www-community/attacks/Clickjacking" target="_blank">Reference – OWASP</a>
+</td>
+</tr>
+
+<tr>
+<td>Malware Injection<br><img src="malware.jpg"></td>
+<td>
+Malware injection inserts malicious software into websites. Visitors may unknowingly download harmful programs. It can cause system compromise and data theft.
+<br>
+<a href="https://www.cisa.gov" target="_blank">Reference – CISA</a>
+</td>
+</tr>
+
+</table>
+
+<!-- ================= TASK 4 ================= -->
+
+<h2 class="section-heading">Task 4 – JavaScript Buttons</h2>
+
+<button id="catBtn" onclick="selectAnimal('Cat','cat.jpg')">Cat</button>
+<button id="dogBtn" onclick="selectAnimal('Dog','dog.jpg')">Dog</button>
+<button id="frogBtn" onclick="selectAnimal('Frog','frog.jpg')">Frog</button>
+
+<br><br>
+
+<input type="text" id="textField" readonly>
+<p id="messageArea"></p>
+<div id="imageArea"></div>
+
+<script>
+
+function selectAnimal(animal, imageFile) {
+
+    const buttons = document.querySelectorAll("button");
+    buttons.forEach(btn => btn.classList.remove("active"));
+
+    document.getElementById(animal.toLowerCase()+"Btn").classList.add("active");
+
+    document.getElementById("textField").value = "User clicks " + animal;
+    document.getElementById("messageArea").innerHTML = animal + " is clicked";
+
+    document.getElementById("imageArea").innerHTML =
+        "<img src='" + imageFile + "' alt='" + animal + " image'>";
+}
+
+</script>
+
+<!-- ================= TASK 5 ================= -->
+
+<h2 class="section-heading">Task 5 – GitHub Repository</h2>
+
+<p>
+<a href="report.pdf" target="_blank">Click here to open GitHub Report</a>
+</p>
+
+<p>
+<a href="https://github.com/usmanfayyaz471/COMP804MuhammadUsmanFayyaz_muf958_A3.git" target="_blank">
+Visit My GitHub Repository
+</a>
+</p>
+
+</body>
+</html>
